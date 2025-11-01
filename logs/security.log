@@ -1,0 +1,37 @@
+[2025-10-31 13:30:08] INFO: File "config.json" baseline recorded.
+[2025-10-31 13:30:08] INFO: File "data.txt" baseline recorded.
+[2025-10-31 13:30:22] INFO: File "config.json" verified OK.
+[2025-10-31 13:30:22] INFO: File "data.txt" verified OK.
+[2025-10-31 13:36:00] INFO: File "config.json" verified OK.
+[2025-10-31 13:36:00] INFO: File "data.txt" verified OK.
+[2025-10-31 13:36:00] INFO: Watching directory "secure_files" for changes...
+[2025-10-31 13:36:06] WARNING: File "config.json" integrity failed!
+[2025-10-31 13:36:19] WARNING: File "config.json" integrity failed!
+[2025-10-31 13:36:25] INFO: File "config.json" verified OK.
+[2025-10-31 13:36:31] WARNING: File "config.json" integrity failed!
+[2025-10-31 13:36:40] WARNING: File "config.json" integrity failed!
+[2025-10-31 13:36:44] INFO: File "config.json" verified OK.
+[2025-10-31 13:36:58] ALERT: Unknown file "awikwok.js" detected.
+[2025-10-31 13:39:26] ALERT: Baseline file "awikwok.js" missing!
+[2025-10-31 13:39:32] ALERT: Unknown file "awikwok.js" detected.
+[2025-10-31 13:39:35] ALERT: Baseline file "awikwok.js" missing!
+[2025-10-31 13:39:52] ALERT: Unknown file "awikwok.js" detected.
+[2025-10-31 13:39:59] WARNING: File "awikwok.js" integrity failed!
+[2025-10-31 22:34:58] INFO: File "awikwok.js" verified OK.
+[2025-10-31 22:34:58] INFO: File "config.json" verified OK.
+[2025-10-31 22:34:58] INFO: File "data.txt" verified OK.
+[2025-10-31 22:34:58] INFO: Watching directory "secure_files" for changes...
+[2025-10-31 22:35:42] WARNING: File "awikwok.js" integrity failed!
+[2025-10-31 22:35:45] WARNING: File "awikwok.js" integrity failed!
+[2025-10-31 22:35:47] INFO: File "awikwok.js" verified OK.
+[2025-10-31 22:35:48] WARNING: File "awikwok.js" integrity failed!
+[2025-10-31 22:35:50] WARNING: File "awikwok.js" integrity failed!
+[2025-10-31 22:35:51] INFO: File "awikwok.js" verified OK.
+[2025-10-31 22:35:51] INFO: File "awikwok.js" verified OK.
+[2025-10-31 22:35:52] INFO: File "awikwok.js" verified OK.
+[2025-10-31 22:36:02] WARNING: File "awikwok.js" integrity failed!
+[2025-10-31 22:36:10] WARNING: File "awikwok.js" integrity failed!
+[2025-10-31 22:36:25] ALERT: Baseline file "awikwok.js" missing!
+[2025-10-31 22:36:40] INFO: File "config.json" verified OK.
+[2025-10-31 22:36:40] INFO: File "data.txt" verified OK.
+[2025-10-31 22:36:40] INFO: Watching directory "secure_files" for changes...

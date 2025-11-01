@@ -1,0 +1,8 @@
+{
+  "appName": "IntegrityMonitor",
+  "version": "1.0.0",
+  "settings": {
+    "retryInterval": 30,
+    "maxAlerts": 5
+  }
+}

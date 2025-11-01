@@ -1,0 +1,24 @@
+{
+  "name": "simulasi-integrity-monitor",
+  "version": "1.0.0",
+  "description": "Simple file integrity monitoring and logging system.",
+  "type": "module",
+  "main": "src/monitor.js",
+  "scripts": {
+    "monitor": "node src/monitor.js",
+    "monitor:once": "node src/monitor.js --once",
+    "report": "node src/report.js",
+    "web": "node src/server.js"
+  },
+  "keywords": [
+    "security",
+    "integrity",
+    "monitoring"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "express": "^4.19.2"
+  }
+}
